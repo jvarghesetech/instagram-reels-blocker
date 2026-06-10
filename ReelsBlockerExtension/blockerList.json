@@ -25,5 +25,14 @@
     "trigger": {
       "url-filter": ".*instagram\\.com.*"
     }
+  },
+  {
+    "action": {
+      "type": "css-display-none",
+      "selector": "._aa4b, ._aa4c, ._ablh"
+    },
+    "trigger": {
+      "url-filter": ".*instagram\\.com.*"
+    }
   }
 ]
