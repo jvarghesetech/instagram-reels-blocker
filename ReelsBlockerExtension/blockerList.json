@@ -1,0 +1,29 @@
+[
+  {
+    "action": {
+      "type": "css-display-none",
+      "selector": "a[href='/reels/'], a[href='/reels'], [aria-label='Reels'], [aria-label='Reels tab'], nav a[href*='reels']"
+    },
+    "trigger": {
+      "url-filter": ".*instagram\\.com.*"
+    }
+  },
+  {
+    "action": {
+      "type": "css-display-none",
+      "selector": "a[href*='/reel/']"
+    },
+    "trigger": {
+      "url-filter": ".*instagram\\.com.*"
+    }
+  },
+  {
+    "action": {
+      "type": "css-display-none",
+      "selector": "div[class*='Reels'], span[class*='reels'], div[data-visualcompletion*='reel']"
+    },
+    "trigger": {
+      "url-filter": ".*instagram\\.com.*"
+    }
+  }
+]
